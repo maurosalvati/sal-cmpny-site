@@ -1,0 +1,54 @@
+{
+  "marca": { "nome": "SAL CMPNY", "instagram": "https://www.instagram.com/salcmpny/", "direct": "https://ig.me/m/salcmpny", "site": "https://salcmpny.com.br" },
+  "camisetas": [
+    { "s": "sal-nao-perca-o-sabor", "n": "Não perca o sabor", "cor": "Branca", "tom": "clara", "lado": "costas", "ref": "Mateus 5:13", "bg": "#cfcbc2", "txt": "#111111", "foco": "49% 50%",
+      "alt": "Homem de costas com camiseta branca e a estampa SAL, não perca o sabor, em preto na vertical",
+      "estampa": "Uma pitada muda a panela inteira. Ninguém vê, todo mundo sente. Não precisa de muito, precisa estar presente. Fora do pote, no meio da mesa. Conserva o que é bom. Dá gosto ao que perdeu.",
+      "biblia": "No Sermão do Monte, Jesus diz aos discípulos: “Vós sois o sal da terra; e, se o sal for insípido, com que se há de salgar?”. Sal que perde o sabor não serve para nada. A estampa lembra disso." },
+    { "s": "de-passagem", "n": "De passagem", "cor": "Off-white", "tom": "clara", "lado": "costas", "ref": "Hebreus 13:14", "bg": "#b51f2a", "txt": "#f8f1e6", "foco": "50% 43%",
+      "alt": "Homem de costas com camiseta off-white e a estampa De Passagem, por enquanto, em vermelho",
+      "estampa": "Cidadão de outro lugar. De passagem, por enquanto. Aqui não é o fim da viagem.",
+      "biblia": "A frase ecoa textos como Filipenses 3:20, “a nossa cidade está nos céus”, e Hebreus 13:14, “não temos aqui cidade permanente”: a vida aqui é caminho, não destino." },
+    { "s": "levanta-e-anda", "n": "Levanta e anda", "cor": "Preta", "tom": "escura", "lado": "costas", "ref": "João 5:8", "bg": "#e39a2d", "txt": "#141109", "foco": "50% 51%",
+      "alt": "Homem de costas com camiseta preta e a estampa Levanta e Anda em letras onduladas off-white",
+      "estampa": "Levanta e anda. Pega a tua maca. O resto é caminho.",
+      "biblia": "No tanque de Betesda, Jesus encontra um homem doente havia 38 anos e diz: “Levanta-te, toma a tua cama e anda”. Ele levanta. A estampa é sobre esse primeiro passo." },
+    { "s": "descansa", "n": "Descansa", "cor": "Branca", "tom": "clara", "lado": "costas", "ref": "Mateus 11:30", "bg": "#141414", "txt": "#f4f2ec", "foco": "50% 46%",
+      "alt": "Pessoa de cabelo longo, de costas, com camiseta branca e a estampa descansa, o fardo é leve",
+      "estampa": "Descansa, o fardo é leve. Pode soltar. A gente carrega junto.",
+      "biblia": "“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.” O texto termina assim: “porque o meu jugo é suave e o meu fardo é leve” (Mateus 11:28 a 30)." },
+    { "s": "ainda-que-a-figueira", "n": "Ainda que a figueira", "cor": "Off-white", "tom": "clara", "lado": "frente", "ref": "Habacuque 3:17", "bg": "#1f4a33", "txt": "#eef5ea", "foco": "50% 48%",
+      "alt": "Homem de frente com camiseta off-white e a estampa Ainda que a figueira não floresça em verde",
+      "estampa": "Ainda que a figueira não floresça.",
+      "biblia": "Habacuque lista tudo o que pode dar errado: a figueira sem flor, a vinha sem fruto, o curral vazio. E termina: “todavia, eu me alegrarei no Senhor” (Habacuque 3:17 e 18)." },
+    { "s": "sal-essencial", "n": "Sal essencial", "cor": "Chumbo estonada", "tom": "escura", "lado": "frente", "ref": "Mateus 5:13", "bg": "#dedbd4", "txt": "#1a1a1a", "foco": "50% 48%",
+      "alt": "Mulher de frente com camiseta chumbo, o logo sal e a frase presente em tudo, visto em nada",
+      "estampa": "Presente em tudo, visto em nada. Conserva. Tempera. Derrete o gelo. Feito para sair do pote. Uso diário.",
+      "biblia": "A peça básica da marca: o logo e a ideia de Mateus 5:13 em poucas palavras. Sal que funciona some na comida e deixa o gosto." }
+  ],
+  "faq": [
+    { "q": "Como eu compro uma camiseta da SAL CMPNY?", "a": "Pelo direct do Instagram @salcmpny. Mande o nome da peça e a gente responde com preço, tamanhos e envio.", "m": 2 },
+    { "q": "Qual o preço e quais tamanhos existem?", "a": "Preço e tamanhos são informados no direct, peça por peça.", "m": 4 },
+    { "q": "Por que o nome “sal”?", "a": "Por causa de Mateus 5:13: “Vós sois o sal da terra”. Sal não aparece, mas dá sabor e conserva.", "m": 0 },
+    { "q": "Preciso ser cristão para usar?", "a": "Não. A camiseta é para quem gostar dela. A história de cada estampa está na página da peça.", "m": 5 }
+  ],
+  "versiculo": {
+    "partes": ["Vós sois o ", "*sal", " da ", "*terra", "; e, se o sal for ", "*insípido", ", com que se há de salgar? Para nada mais presta senão para se ", "*lançar fora", " e ser pisado pelos homens."],
+    "notas": [
+      ["Sal", "No tempo de Jesus, o sal conservava a comida, numa época sem geladeira, e dava sabor. Pouco sal muda o prato inteiro."],
+      ["Terra", "O sal só funciona misturado. A imagem é de gente presente no dia a dia dos outros, e não guardada à parte."],
+      ["Insípido", "É o sal que já não salga. Por fora parece igual, mas perdeu a única coisa que o fazia útil."],
+      ["Lançar fora", "O aviso é direto: fé que não toca nada em volta não cumpre a função. Logo depois vem “vós sois a luz do mundo” (Mateus 5:14)."]
+    ]
+  },
+  "usos": [
+    ["Conserva", "Antes da geladeira, era o sal que impedia a comida de estragar. Ser sal é segurar o que é bom.", "#e39a2d", "#141109"],
+    ["Dá sabor", "Uma pitada basta para a panela inteira. Não é questão de quantidade, é de presença.", "#b51f2a", "#f8f1e6"],
+    ["Desaparece", "Ninguém vê o sal no prato pronto, mas todo mundo percebe quando ele falta.", "#141414", "#f4f2ec"]
+  ],
+  "outros": [
+    { "q": "Marcos 9:50", "a": "“Tende sal em vós mesmos, e paz uns com os outros.” Aqui o sal aparece ligado à convivência." },
+    { "q": "Colossenses 4:6", "a": "A palavra deve ser “temperada com sal”: dita com graça, na medida certa para cada pessoa." },
+    { "q": "Levítico 2:13", "a": "As ofertas de cereais levavam sal. Ele era sinal da aliança, algo que não se estraga." }
+  ]
+}
